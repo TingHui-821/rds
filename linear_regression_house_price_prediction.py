@@ -22,6 +22,6 @@ user_input = st.number.input('Enter house size:', min_value=100,
 input_array = np.array([user_input]).reshape(-1, 1)
 
 # Predict the house price
-if st,button('Predict Price'):
+if st.button('Predict Price'):
   predicted_price = model.predict(input_array)
   st.write(f"The predicted house price is : ${predicted_price[0]: .2f}")
